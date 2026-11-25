@@ -201,8 +201,8 @@ Me dedico al desarrollo web construyendo soluciones completas de principio a fin
 
 <div align="center">
   <a href="https://github.com/BryanDZV">
-    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=BryanDZV&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true" alt="Bryan's GitHub Stats" />
-    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=BryanDZV&layout=compact&langs_count=8&theme=algolia&hide_border=true" alt="Top Languages" />
+    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=BryanDZV&show_icons=true&theme=algolia&hide_border=true" alt="Bryan's GitHub Stats" />
+    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BryanDZV&layout=compact&langs_count=8&theme=algolia&hide_border=true" alt="Top Languages" />
   </a>
 </div>
 
@@ -216,6 +216,11 @@ Me dedico al desarrollo web construyendo soluciones completas de principio a fin
   <a href="https://github.com/BryanDZV">
     <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BryanDZV&theme=algolia" alt="Gráfico de actividad de commits" />
   </a>
+</div>
+
+<div align="center">
+  <h3>🛠️ Tecnologías</h3>
+  <img src="https://skillicons.dev/icons?i=java,spring,docker,js,ts,react,html,css,mysql,git,github,aws" alt="Tecnologías" />
 </div>
 
 ---
