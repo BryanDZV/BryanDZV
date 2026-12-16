@@ -74,15 +74,12 @@ Me dedico al desarrollo web construyendo soluciones completas de principio a fin
       <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,githubactions,git,linux,vercel&perline=3" alt="DB and DevOps Icons" />
       <br><br>
       <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-      <img src=""/>
     </td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=jest,vitest,postman&perline=3" alt="Testing Icons" />
       <br><br>
       <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white"/>
       <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white"/>
-      <img src=""/>
-      <img src=""/>
       <img src="https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white"/>
     </td>
   </tr>
