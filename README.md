@@ -12,7 +12,7 @@
 <br>
  
 <div align="center">
-  <img src="assets/banner.png" style="width:100%; border-radius: 8px;" alt="Banner Bryan Zavala">
+  <img src="https://raw.githubusercontent.com/BryanDZV/BryanDZV/main/assets/banner.png?v=20261216" width="100%" alt="Banner Bryan Zavala">
 </div>
  
 <br>
