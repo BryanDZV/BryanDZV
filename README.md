@@ -42,7 +42,7 @@ Soy desarrollador full stack junior y construyo aplicaciones de principio a fin:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">✨ Portafolio con API propia</h3>
+      <h3 align="center"> Portafolio con API propia</h3>
       <div align="center">
         <img src="https://res.cloudinary.com/ds8asomir/image/upload/v1786999304/khdbxbftafgm7uywclnm.jpg" width="100%" alt="✨ Portafolio con API propia">
         <br><br>
@@ -52,7 +52,7 @@ Soy desarrollador full stack junior y construyo aplicaciones de principio a fin:
       </div>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🐾 Protectora Animal</h3>
+      <h3 align="center">🐾 Protectora Animal con API propia</h3>
       <div align="center">
         <img src="https://res.cloudinary.com/ds8asomir/image/upload/v1740436025/PROTECTORA_vcjumx.png" width="100%" alt="🐾 Protectora Animal">
         <br><br>
@@ -64,7 +64,7 @@ Soy desarrollador full stack junior y construyo aplicaciones de principio a fin:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🃏 Phrasal Verbs (en desarrollo)</h3>
+      <h3 align="center">🃏 Phrasal Verbs (en desarrollo) con API propia</h3>
       <div align="center">
         <img src="https://res.cloudinary.com/ds8asomir/image/upload/v1797466491/phrasal-verbs_bbok8w.png" width="100%" alt="Portada provisional de Phrasal Verbs">
 <br><br>
@@ -137,19 +137,20 @@ Soy desarrollador full stack junior y construyo aplicaciones de principio a fin:
 ---
 
 ## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="32" alt=""> Actividad, Commits y Estadísticas en Tiempo Real
- 
+
 <div align="center">
   <a href="https://github.com/BryanDZV">
     <img height="165em" src="https://github-readme-stats.vercel.app/api?username=BryanDZV&show_icons=true&theme=algolia&hide_border=true" alt="Bryan's GitHub Stats" />
+    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BryanDZV&layout=compact&langs_count=8&theme=algolia&hide_border=true" alt="Top Languages" />
   </a>
 </div>
- 
+
 <div align="center">
   <a href="https://github.com/BryanDZV">
     <img height="165em" src="https://streak-stats.demolab.com?user=BryanDZV&theme=algolia&hide_border=true&locale=es" alt="GitHub Streak" />
   </a>
 </div>
- 
+
 <div align="center">
   <a href="https://github.com/BryanDZV">
     <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BryanDZV&theme=algolia" alt="Gráfico de actividad de commits" />
