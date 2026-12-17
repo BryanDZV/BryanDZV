@@ -44,7 +44,7 @@ Soy desarrollador full stack junior y construyo aplicaciones de principio a fin:
     <td width="50%" valign="top">
       <h3 align="center">✨ Portafolio con API propia</h3>
       <div align="center">
-        <img src="https://i.imgur.com/NUfB1vR.png" width="100%" alt="✨ Portafolio con API propia">
+        <img src="https://res.cloudinary.com/ds8asomir/image/upload/v1786999304/khdbxbftafgm7uywclnm.jpg" width="100%" alt="✨ Portafolio con API propia">
         <br><br>
         <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-000?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Security-000?style=flat-square&logo=springsecurity&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=white"/>
         <p>Portafolio multilenguaje con panel de administración. Backend propio en Java con Spring Boot: API REST, login con JWT y documentación con Swagger.</p>
@@ -66,6 +66,8 @@ Soy desarrollador full stack junior y construyo aplicaciones de principio a fin:
     <td width="50%" valign="top">
       <h3 align="center">🃏 Phrasal Verbs (en desarrollo)</h3>
       <div align="center">
+        <img src="https://res.cloudinary.com/ds8asomir/image/upload/v1797466491/phrasal-verbs_bbok8w.png" width="100%" alt="Portada provisional de Phrasal Verbs">
+<br><br>
         <img src="https://img.shields.io/badge/Spring_Boot-000?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=white"/>
         <p>Juego de memoria para aprender phrasal verbs de nivel B2. API REST con Spring Boot y frontend en Next.js. Ahora mismo trabajo en el juego de traducción.</p>
         <a href="https://github.com/BryanDZV/PhrasalVerb_FrontEnd"><img src="https://img.shields.io/badge/Frontend-000?style=for-the-badge&logo=github&logoColor=white" alt="Frontend"/></a> <a href="https://github.com/BryanDZV/PhrasalVerb_Backend"><img src="https://img.shields.io/badge/Backend-000?style=for-the-badge&logo=github&logoColor=white" alt="Backend"/></a>
@@ -74,7 +76,7 @@ Soy desarrollador full stack junior y construyo aplicaciones de principio a fin:
     <td width="50%" valign="top">
       <h3 align="center">💰 Gestor Financiero</h3>
       <div align="center">
-        <img src="https://i.imgur.com/OcNOBLJ.png" width="100%" alt="💰 Gestor Financiero">
+        <img src="https://res.cloudinary.com/ds8asomir/image/upload/v1786999329/pj3byzhv9bbi59xdfogm.png" width="100%" alt="💰 Gestor Financiero">
         <br><br>
         <img src="https://img.shields.io/badge/React_Router-000?style=flat-square&logo=reactrouter&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Actions-000?style=flat-square&logo=githubactions&logoColor=white"/>
         <p>Finanzas personales: cuentas, movimientos, presupuestos y análisis. Con Docker y CI/CD en GitHub Actions.</p>
